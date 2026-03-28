@@ -1,0 +1,35 @@
+.env
+/**/.venv
+node_modules
+/**/venv*
+/**/.vscode
+.vscode
+/**/.terraform
+/**/weaviate_data
+/**/portainer_data
+/**/postgres_data
+/**/__pycache__
+/**/git-exclude-files
+/**/.streamlit/secrets.toml
+secrets.toml
+*.so
+.Python
+*$py.class
+
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs and build files
+*.log
+
+# Build directories
+dist/
+build/
+*.egg-info/
+
+faiss_index

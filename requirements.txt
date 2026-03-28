@@ -1,0 +1,17 @@
+# Core dependencies
+streamlit
+openai
+google-genai
+faiss-cpu
+numpy
+python-dotenv
+
+# For document processing
+pandas
+pypdf
+python-docx
+openpyxl
+beautifulsoup4
+tabulate
+
+bcrypt
